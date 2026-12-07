@@ -40,6 +40,8 @@ Observe the plot and evaluate the design decisions made. Check what graphical pr
 ## Visualisations
 One submission was received for this challenge. During the webinar, step-by-step improvements moving from the original visualisation to the final submission were presented and discussed. Each step is presented below, along with notes on what is changed each time.
 
+**Acknowledgement:** This month's submission was provided by **Steffen Jeske** and **Dennis Busse**.
+
 <a id="example1"></a>
 
 ### Rebuild of the original visualisation
