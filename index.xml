@@ -7,7 +7,20 @@
     <description>The blog of the PSI Visualisation SIG
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>Wed, 11 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Wonderful Wednesday December 2026 (80)</title>
+      <dc:creator>PSI VIS SIG</dc:creator>
+      <link>https://graphicsprinciples.github.io/posts/2026-12-09-wonderful-wednesday-december-2026</link>
+      <description>Treatment Safety</description>
+      <category>Wonderful Wednesdays</category>
+      <category>Adverse events</category>
+      <category>Competing risk</category>
+      <category>Kaplan-Meier</category>
+      <guid>https://graphicsprinciples.github.io/posts/2026-12-09-wonderful-wednesday-december-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <media:content url="https://graphicsprinciples.github.io/posts/2026-12-09-wonderful-wednesday-december-2026/./images/Submission1Plot2.png" medium="image" type="image/png" width="3150" height="2040"/>
+    </item>
     <item>
       <title>Wonderful Wednesday November 2026 (79)</title>
       <dc:creator>PSI VIS SIG</dc:creator>

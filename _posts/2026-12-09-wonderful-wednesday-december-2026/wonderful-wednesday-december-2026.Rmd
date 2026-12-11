@@ -1,0 +1,194 @@
+---
+title: "Wonderful Wednesday December 2026 (80)"
+description: |
+  Treatment Safety
+  
+  
+author:
+  - name: PSI VIS SIG
+    url: https://www.psiweb.org/sigs-special-interest-groups/visualisation
+date: 12-09-2026
+categories:
+  - Wonderful Wednesdays
+  - Adverse events
+  - Competing risk
+  - Kaplan-Meier
+base_url: https://vis-sig.github.io/blog
+preview: ./images/Submission1Plot2.png
+output:
+  distill::distill_article:
+    self_contained: false
+    toc: true
+ 
+---
+
+
+# Treatment Safety
+
+**Is the New Treatment Safer - or Are Patients Simply Stopping It Earlier?**
+
+A time-to-event analysis with competing risks
+
+## Background
+A pharmaceutical company has completed a randomised study comparing an experimental therapy with standard of care in patients with a chronic inflammatory disease. The clinical team is concerned about peripheral neuropathy, an adverse event that may develop with prolonged treatment exposure. Initial summaries suggest fewer neuropathy events in the experimental arm. The team asks whether this means the new therapy has a more favorable neuropathy safety profile. Not every patient remains on randomised treatment. Some permanently discontinue treatment for reasons including tolerability, lack of efficacy, and patient preference. The study captures the first occurrence of neuropathy, permanent discontinuation, or the end of available follow-up.
+
+## Challenge
+Using visualisation as your primary tool, explore whether the observed neuropathy results support the proposed safety claim. What additional questions arise from the way follow-up and treatment discontinuation are recorded?
+
+- Explore how and when different first events occur across randomised groups.
+
+- Decide which time-to-event quantities are clinically meaningful and which statistical methods match those questions.
+
+- Investigate the influence of permanent treatment discontinuation on interpretation of neuropathy risk.
+
+- Communicate a balanced conclusion for a multidisciplinary clinical development team.
+
+## Motivating Examples
+The following visualisations were presented during the introduction of the challenge, to highlight some interesting features in the data which might warrant further exploration
+
+**Stacked bar charts showing the distribution of neuropathy, discontinuation, and censoring**
+![](./images/Example1.png)  
+
+**Aalen-Johansen cumulative incidence curves for neuropathy and discontinuation**
+![](./images/Example2.png)  
+
+**Cumulative incidence function versus 1 - Kaplan-Meier for neuropathy**
+![](./images/Example3.png)  
+
+**Grouped bar chart of reasons for discontinuation**
+![](./images/Example4.png) 
+
+## Visualisations
+
+### Submission 1
+
+**Acknowledgement:** The first submission was provided by **Steffen Jeske** and **Dennis Busse**.
+
+<a id="example1"></a>
+
+### Submission 1 - Plot 1
+
+![](./images/Submission1Plot1.png) 
+
+<a id="example2"></a>
+
+### Submission 1 - Plot 2
+
+![](./images/Submission1Plot2.png) 
+
+The R code for Submission 1 can be found [here](#example1and2 code). The authors also submitted a commentary of their findings, which is provided [here](#example1 commentary).
+
+### Submission 2
+
+<a id="example3"></a>
+
+### Submission 2 - Plot 1
+
+Note: this is an animated plot. Refresh the page to watch the animation from the beginning.
+
+![](./images/Submission2Plot1.gif) 
+
+<a id="example4"></a>
+
+### Submission 2 - Plot 2
+
+Note: this is an animated plot. Refresh the page to watch the animation from the beginning.
+
+![](./images/Submission2Plot2.gif) 
+
+<a id="example5"></a>
+
+### Submission 2 - Plot 3
+
+![](./images/Submission2Plot3.png) 
+
+The R code for Submission 2 can be found [here](#example3and4and5 code).
+
+<a id="example6"></a>
+
+### Submission 3
+
+![](./images/Submission3.gif) 
+
+[link to code](#example6 code).
+
+### Commentary of Findings from Submission 1 Authors
+
+<a id="example1 commentary"></a>
+
+**Message for the clinical team**
+
+Per month on treatment, we find no detectable difference in neuropathy risk. The experimental arm has fewer
+neuropathies because two third of patients stopped treatment early, mostly for gastrointestinal intolerance.
+The data do not support a claim of lower neuropathy risk.
+
+**How and when first events occur**
+
+Neuropathy was the first event in 37 (25%) experimental and 54 (36%) standard-of-care patients. Discontin
+uation came first in 97 (65%) against 44 (29%), and earlier (median 4.9 vs 7.1 months). Gastrointestinal
+intolerance explains most of the gap (49 vs 8).
+
+**Clinically meaningful quantities**
+
+“Safer” can mean two things. Do fewer patients develop neuropathy as their first event? That is the cumulative
+incidence, which favours the experimental arm partly because patients stop earlier. Is the drug less neurotoxic
+per month of exposure? That is the rate per month on treatment (Figure 2) or the cause-specific hazard.
+Both end the time at risk at discontinuation, a while-on-treatment strategy. A third question stays open:
+what happens after patients stop? A treatment-policy estimand would answer it, but neuropathy was not
+systematically recorded after discontinuation.
+
+**How discontinuation affects the interpretation of neuropathy risk**
+
+Both arms accumulate neuropathies at a similar pace: 3.8 (95% CI 2.7 to 5.3) vs 3.7 (2.8 to 4.9) per 100
+patient-months, an incidence rate ratio of 1.03 (0.66 to 1.59). The cause-specific hazard ratio agrees (1.02,
+0.67 to 1.56), and the wide intervals do not show equivalence either. The experimental line simply ends
+earlier, at 963 instead of 1,442 months on treatment. Another 972 months, half of its planned follow-up, went
+unrecorded.
+
+High baseline severity predicts neuropathy (HR 1.84, 1.21 to 2.80) and was more common in the experimental
+arm (49% vs 41%). The adjusted treatment HR is still 0.99.
+
+**What each figure reveals and obscures**
+
+- Figure 1 shows each patient’s path, including the reason for stopping and the unrecorded time. It shows
+counts rather than rates and gives no confidence intervals.
+
+- Figure 2 shows the rate per month on treatment and the treatment time each arm contributed. It hides
+when events occur and how the months are spread across patients.
+
+**Assumptions and limitations**
+
+Pooling patient-months assumes a roughly constant rate. Pooling patient-months assumes that a month
+early in treatment carries about the same risk as a month later on. Rates calculated separately for each
+three-month period were similar in both arms. Discontinuation may still relate to neuropathy risk in ways
+the measured factors miss. Neither figure shows neuropathy grade or benefit-risk.
+
+[Back to blog](#example1)
+
+## Code
+
+<a id="example1and2 code"></a>
+
+### Code for Submission 1
+
+```{r, echo = TRUE, eval=FALSE, code = readLines("./code/Submission1Code.R")}
+
+```
+
+<a id="example3and4and5 code"></a>
+
+### Code for Submission 2
+
+```{r, echo = TRUE, eval=FALSE, code = readLines("./code/Submission2Code.R")}
+
+```
+
+<a id="example6 code"></a>
+
+### Code for Submission 3
+
+```{r, echo = TRUE, eval=FALSE, code = readLines("./code/Submission3Code.R")}
+
+```
+
+[Back to blog](#example1)
