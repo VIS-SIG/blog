@@ -1,0 +1,133 @@
+---
+title: "Best of 2026"
+description: |
+  Choose Your Favourite 2026 Submission, To Discuss in The January 2027 Webinar
+  
+  
+author:
+  - name: PSI VIS SIG
+    url: https://www.psiweb.org/sigs-special-interest-groups/visualisation
+date: 12-23-2026
+categories:
+  - Wonderful Wednesdays
+  - Best of
+base_url: https://vis-sig.github.io/blog
+preview: ./images/Option4.png
+output:
+  distill::distill_article:
+    self_contained: false
+    toc: true
+ 
+---
+
+
+# Best of 2026
+
+## Background
+At the end of the December 2026 webinar, the challenge was set to submit your favourite visualisation(s) from 2026, either from Wonderful Wednesday submissions or elsewhere. To help you choose your favourite Wonderful Wednesday submission(s), we have shortlisted some candidates below.
+
+
+## Options
+<a id="example1"></a>
+
+### Option 1
+
+**Webinar:** January 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2025/2025-08-13/).
+
+**Submission:** This was an interactive submission. See the interactive version [here](1-MAFLD_explorer-ThomasW.html).
+
+![](./images/Option1.png) 
+
+### Option 2
+
+**Webinar:** February 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-01-14/).
+
+**Submission:**
+
+![](./images/Option2.png) 
+
+### Option 3
+
+**Webinar:** May 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-04-08/).
+
+**Submission:**
+
+![](./images/Option3.png) 
+
+### Option 4
+
+**Webinar:** May 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-04-08/).
+
+**Submission:**
+
+![](./images/Option4.png) 
+
+### Option 5
+
+**Webinar:** July 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-06-10/).
+
+**Submission:** This was an interactive submission. See the interactive version [here](interactive_pk_visualisation.html).
+
+![](./images/Option5.png) 
+
+### Option 6
+
+**Webinar:** July 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-06-10/).
+
+**Submission:** This was an interactive submission. See the interactive version [here](pk_scroll_story.html).
+
+![](./images/Option6.png) 
+
+### Option 7
+
+**Webinar:** October 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-09-09/).
+
+**Submission:** This was an interactive submission. See the interactive version [here](https://mallettstats.shinyapps.io/VaccineSafety/).
+
+![](./images/Option7.png) 
+
+### Option 8
+
+**Webinar:** November 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-10-14/).
+
+**Submission:**
+
+![](./images/Option8.png) 
+
+### Option 9
+
+**Webinar:** December 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-11-11/).
+
+**Submission:**
+
+![](./images/Option9.png) 
+
+### Option 10
+
+**Webinar:** December 2026.
+
+**Challenge Description:** See [**here**](https://vis-sig.github.io/Wonderful-Wednesdays/data/2026/2026-11-11/).
+
+**Submission:** (Note, this is an animated plot - refresh the page to watch the animation from the beginning).
+
+![](./images/Option10.gif) 
+
+[Back to blog](#example1)

@@ -1,5 +1,27 @@
 [
   {
+    "path": "posts/2026-12-23-best-of-2026/",
+    "title": "Best of 2026",
+    "description": "Choose Your Favourite 2026 Submission, To Discuss in The January 2027 Webinar",
+    "author": [
+      {
+        "name": "PSI VIS SIG",
+        "url": "https://www.psiweb.org/sigs-special-interest-groups/visualisation"
+      }
+    ],
+    "date": "2026-12-23",
+    "categories": [
+      "Wonderful Wednesdays",
+      "Best of"
+    ],
+    "contents": "\r\n\r\nContents\r\nBest of 2026\r\nBackground\r\nOptions\r\nOption 1\r\nOption 2\r\nOption 3\r\nOption 4\r\nOption 5\r\nOption 6\r\nOption 7\r\nOption 8\r\nOption 9\r\nOption 10\r\n\r\n\r\n\r\nBest of 2026\r\nBackground\r\nAt the end of the December 2026 webinar, the challenge was set to submit your favourite visualisation(s) from 2026, either from Wonderful Wednesday submissions or elsewhere. To help you choose your favourite Wonderful Wednesday submission(s), we have shortlisted some candidates below.\r\nOptions\r\n\r\nOption 1\r\nWebinar: January 2026.\r\nChallenge Description: See here.\r\nSubmission: This was an interactive submission. See the interactive version here.\r\n\r\nOption 2\r\nWebinar: February 2026.\r\nChallenge Description: See here.\r\nSubmission:\r\n\r\nOption 3\r\nWebinar: May 2026.\r\nChallenge Description: See here.\r\nSubmission:\r\n\r\nOption 4\r\nWebinar: May 2026.\r\nChallenge Description: See here.\r\nSubmission:\r\n\r\nOption 5\r\nWebinar: July 2026.\r\nChallenge Description: See here.\r\nSubmission: This was an interactive submission. See the interactive version here.\r\n\r\nOption 6\r\nWebinar: July 2026.\r\nChallenge Description: See here.\r\nSubmission: This was an interactive submission. See the interactive version here.\r\n\r\nOption 7\r\nWebinar: October 2026.\r\nChallenge Description: See here.\r\nSubmission: This was an interactive submission. See the interactive version here.\r\n\r\nOption 8\r\nWebinar: November 2026.\r\nChallenge Description: See here.\r\nSubmission:\r\n\r\nOption 9\r\nWebinar: December 2026.\r\nChallenge Description: See here.\r\nSubmission:\r\n\r\nOption 10\r\nWebinar: December 2026.\r\nChallenge Description: See here.\r\nSubmission: (Note, this is an animated plot - refresh the page to watch the animation from the beginning).\r\n\r\nBack to blog\r\n\r\n\r\n\r\n",
+    "preview": "posts/2026-12-23-best-of-2026/./images/Option4.png",
+    "last_modified": "2026-12-23T10:36:52+00:00",
+    "input_file": "best-of-2026.knit.md",
+    "preview_width": 1146,
+    "preview_height": 615
+  },
+  {
     "path": "posts/2026-12-09-wonderful-wednesday-december-2026/",
     "title": "Wonderful Wednesday December 2026 (80)",
     "description": "Treatment Safety",
